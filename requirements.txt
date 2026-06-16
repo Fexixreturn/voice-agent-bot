@@ -1,0 +1,5 @@
+requests
+faster-whisper
+edge-tts
+av
+# optional (LLM brain upsell): anthropic
